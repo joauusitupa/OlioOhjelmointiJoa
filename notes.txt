@@ -1,3 +1,5 @@
 Git Bash -komento: tsc
 
-Seuraava tehtävä: 2.2 | 7.10.26.
+
+19.11.26.
+- Nykyinen tehtävä: 2.3
