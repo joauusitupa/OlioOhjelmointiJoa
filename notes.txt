@@ -2,4 +2,4 @@ Git Bash -komento: tsc
 
 
 7.12.26.
-- Nykyinen tehtävä: 2.6
+- Nykyinen tehtävä: 2.6, osa 1
